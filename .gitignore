@@ -1,0 +1,34 @@
+# n8n specific
+*.sqlite
+*.db
+node_modules/
+.n8n/
+
+# Credentials and secrets
+.env
+.env.local
+credentials.json
+*-credentials.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Generated files
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
